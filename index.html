@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoNote // Güvenli Veri Kasası</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🔒 CryptoNote: Yerel Şifreli Kasa</h1>
+        <p class="subtitle">Verileriniz tarayıcınızdan çıkmaz, AES-GCM ile şifrelenir.</p>
+
+        <div class="vault-auth">
+            <h3>1. Ana şifreyi girin</h3>
+            <input type="password" id="master-password" placeholder="Kasa kilit şifresi" required>
+            <p class="warning">⚠️ Bu şifre yalnızca tarayıcıda işlenir. Unutulduğunda veriye erişim mümkün değildir.</p>
+        </div>
+
+        <form id="note-form">
+            <h3>2. Yeni güvenli not ekleyin</h3>
+            <input type="text" id="note-title" placeholder="Not başlığı" required>
+            <textarea id="note-content" placeholder="Şifrelenecek içerik" rows="4" required></textarea>
+            <button type="submit">Şifrele ve kaydet</button>
+        </form>
+
+        <h2>🔑 Kasanızdaki Şifreli Veriler</h2>
+        <div id="vault-list"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
